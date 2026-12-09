@@ -1,0 +1,1502 @@
+[
+  {
+    "country": "Algeria",
+    "iso3": "DZA",
+    "continent": "Africa",
+    "trade": 49.66,
+    "geo_trade": 13.97,
+    "income": 13434,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Angola",
+    "iso3": "AGO",
+    "continent": "Africa",
+    "trade": 69.1,
+    "geo_trade": 11.51,
+    "income": 1742,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Argentina",
+    "iso3": "ARG",
+    "continent": "South America",
+    "trade": 17.1,
+    "geo_trade": 5.6,
+    "income": 14955,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Australia",
+    "iso3": "AUS",
+    "continent": "Oceania",
+    "trade": 35.28,
+    "geo_trade": 4.07,
+    "income": 28960,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Austria",
+    "iso3": "AUT",
+    "continent": "Europe",
+    "trade": 81.27,
+    "geo_trade": 36.64,
+    "income": 23837,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Bahamas",
+    "iso3": "BHS",
+    "continent": "North and Central America",
+    "trade": 124.11,
+    "geo_trade": 38.03,
+    "income": 29815,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Bahrain",
+    "iso3": "BHR",
+    "continent": "Asia",
+    "trade": 188.7,
+    "geo_trade": 71.82,
+    "income": 22840,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Bangladesh",
+    "iso3": "BGD",
+    "continent": "Asia",
+    "trade": 25.78,
+    "geo_trade": 10.31,
+    "income": 4265,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Barbados",
+    "iso3": "BRB",
+    "continent": "North and Central America",
+    "trade": 130.3,
+    "geo_trade": 56.1,
+    "income": 12212,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Belgium",
+    "iso3": "BEL",
+    "continent": "Europe",
+    "trade": 151.34,
+    "geo_trade": 52.46,
+    "income": 27325,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Belize",
+    "iso3": "BLZ",
+    "continent": "North and Central America",
+    "trade": 183.27,
+    "geo_trade": 87.48,
+    "income": 8487,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Benin",
+    "iso3": "BEN",
+    "continent": "Africa",
+    "trade": 76.99,
+    "geo_trade": 42.2,
+    "income": 2391,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Bhutan",
+    "iso3": "BTN",
+    "continent": "Asia",
+    "trade": 62.54,
+    "geo_trade": 37.74,
+    "income": 1504,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Bolivia",
+    "iso3": "BOL",
+    "continent": "South America",
+    "trade": 30.27,
+    "geo_trade": 8.06,
+    "income": 5623,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Botswana",
+    "iso3": "BWA",
+    "continent": "Africa",
+    "trade": 121.28,
+    "geo_trade": 24.03,
+    "income": 6792,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Brazil",
+    "iso3": "BRA",
+    "continent": "South America",
+    "trade": 19.34,
+    "geo_trade": 3.03,
+    "income": 10977,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Bulgaria",
+    "iso3": "BGR",
+    "continent": "Europe",
+    "trade": 85.99,
+    "geo_trade": 31.12,
+    "income": 9662,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Burkina Faso",
+    "iso3": "BFA",
+    "continent": "Africa",
+    "trade": 52.42,
+    "geo_trade": 14.1,
+    "income": 940,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Burundi",
+    "iso3": "BDI",
+    "continent": "Africa",
+    "trade": 30.82,
+    "geo_trade": 24.86,
+    "income": 986,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Cameroon",
+    "iso3": "CMR",
+    "continent": "Africa",
+    "trade": 57.67,
+    "geo_trade": 15.79,
+    "income": 3869,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Canada",
+    "iso3": "CAN",
+    "continent": "North and Central America",
+    "trade": 54.48,
+    "geo_trade": 4.97,
+    "income": 31147,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Cape Verde Islands",
+    "iso3": "CPV",
+    "continent": "Africa",
+    "trade": 118.02,
+    "geo_trade": 45.11,
+    "income": 2829,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Central African Republic",
+    "iso3": "CAF",
+    "continent": "Africa",
+    "trade": 65.23,
+    "geo_trade": 15.13,
+    "income": 1266,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Chad",
+    "iso3": "TCD",
+    "continent": "Africa",
+    "trade": 61.43,
+    "geo_trade": 12,
+    "income": 1146,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Chile",
+    "iso3": "CHL",
+    "continent": "South America",
+    "trade": 53.85,
+    "geo_trade": 7.25,
+    "income": 9768,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "China",
+    "iso3": "CHN",
+    "continent": "Asia",
+    "trade": 19.44,
+    "geo_trade": 2.3,
+    "income": 2166,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Colombia",
+    "iso3": "COL",
+    "continent": "South America",
+    "trade": 26.33,
+    "geo_trade": 7.54,
+    "income": 9276,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Comoros",
+    "iso3": "COM",
+    "continent": "Africa",
+    "trade": 67.06,
+    "geo_trade": 46.77,
+    "income": 1400,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Congo",
+    "iso3": "COG",
+    "continent": "Africa",
+    "trade": 112.81,
+    "geo_trade": 25.77,
+    "income": 6878,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Costa Rica",
+    "iso3": "CRI",
+    "continent": "North and Central America",
+    "trade": 63.19,
+    "geo_trade": 23.37,
+    "income": 9148,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Cyprus",
+    "iso3": "CYP",
+    "continent": "Europe",
+    "trade": 107.57,
+    "geo_trade": 54.39,
+    "income": 13918,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Czechoslovakia",
+    "iso3": "CZE",
+    "continent": "Europe",
+    "trade": 69.45,
+    "geo_trade": 21.07,
+    "income": 7467,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Denmark",
+    "iso3": "DNK",
+    "continent": "Europe",
+    "trade": 72.99,
+    "geo_trade": 30.89,
+    "income": 23861,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Djibouti",
+    "iso3": "DJI",
+    "continent": "Africa",
+    "trade": 117.06,
+    "geo_trade": 70.97,
+    "income": 4647,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Dominica",
+    "iso3": "DMA",
+    "continent": "North and Central America",
+    "trade": 103.09,
+    "geo_trade": 75.08,
+    "income": 6163,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Dominican Republic",
+    "iso3": "DOM",
+    "continent": "North and Central America",
+    "trade": 64.24,
+    "geo_trade": 22.37,
+    "income": 7082,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Ecuador",
+    "iso3": "ECU",
+    "continent": "South America",
+    "trade": 47.63,
+    "geo_trade": 11.42,
+    "income": 9615,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Egypt",
+    "iso3": "EGY",
+    "continent": "Africa",
+    "trade": 51.97,
+    "geo_trade": 11.75,
+    "income": 7142,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "El Salvador",
+    "iso3": "SLV",
+    "continent": "North and Central America",
+    "trade": 52.21,
+    "geo_trade": 28.91,
+    "income": 5547,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Ethiopia",
+    "iso3": "ETH",
+    "continent": "Africa",
+    "trade": 34.13,
+    "geo_trade": 8.44,
+    "income": 705,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Fiji",
+    "iso3": "FJI",
+    "continent": "Oceania",
+    "trade": 89.13,
+    "geo_trade": 18.56,
+    "income": 9840,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Finland",
+    "iso3": "FIN",
+    "continent": "Europe",
+    "trade": 57.5,
+    "geo_trade": 21.64,
+    "income": 23700,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "France",
+    "iso3": "FRA",
+    "continent": "Europe",
+    "trade": 47.17,
+    "geo_trade": 15.26,
+    "income": 27064,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Gabon",
+    "iso3": "GAB",
+    "continent": "Africa",
+    "trade": 100.18,
+    "geo_trade": 30.65,
+    "income": 9672,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Gambia",
+    "iso3": "GMB",
+    "continent": "Africa",
+    "trade": 89.14,
+    "geo_trade": 52.2,
+    "income": 1609,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Germany, West",
+    "iso3": "DEU",
+    "continent": "Europe",
+    "trade": 61.52,
+    "geo_trade": 18.47,
+    "income": 27252,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Ghana",
+    "iso3": "GHA",
+    "continent": "Africa",
+    "trade": 21.29,
+    "geo_trade": 18.87,
+    "income": 2237,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Greece",
+    "iso3": "GRC",
+    "continent": "Europe",
+    "trade": 53.97,
+    "geo_trade": 27.01,
+    "income": 16270,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Grenada",
+    "iso3": "GRD",
+    "continent": "North and Central America",
+    "trade": 120.63,
+    "geo_trade": 81.25,
+    "income": 4502,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Guatemala",
+    "iso3": "GTM",
+    "continent": "North and Central America",
+    "trade": 24.94,
+    "geo_trade": 22.04,
+    "income": 7358,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Guinea",
+    "iso3": "GIN",
+    "continent": "Africa",
+    "trade": 71.8,
+    "geo_trade": 23.95,
+    "income": 1583,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Guinea-Bissau",
+    "iso3": "GNB",
+    "continent": "Africa",
+    "trade": 62.74,
+    "geo_trade": 42.24,
+    "income": 1354,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Guyana",
+    "iso3": "GUY",
+    "continent": "South America",
+    "trade": 109.95,
+    "geo_trade": 25.92,
+    "income": 3573,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Haiti",
+    "iso3": "HTI",
+    "continent": "North and Central America",
+    "trade": 38.44,
+    "geo_trade": 20.44,
+    "income": 2125,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Honduras",
+    "iso3": "HND",
+    "continent": "North and Central America",
+    "trade": 54.15,
+    "geo_trade": 27.58,
+    "income": 4652,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Hong Kong",
+    "iso3": "HKG",
+    "continent": "Asia",
+    "trade": 209.52,
+    "geo_trade": 35.88,
+    "income": 16447,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Hungary",
+    "iso3": "HUN",
+    "continent": "Europe",
+    "trade": 82.32,
+    "geo_trade": 26.92,
+    "income": 10827,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Iceland",
+    "iso3": "ISL",
+    "continent": "Europe",
+    "trade": 81.83,
+    "geo_trade": 33.08,
+    "income": 23256,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "India",
+    "iso3": "IND",
+    "continent": "Asia",
+    "trade": 15.04,
+    "geo_trade": 3.29,
+    "income": 2719,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Indonesia",
+    "iso3": "IDN",
+    "continent": "Asia",
+    "trade": 42.66,
+    "geo_trade": 4.47,
+    "income": 4332,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Iran",
+    "iso3": "IRN",
+    "continent": "Asia",
+    "trade": 15.2,
+    "geo_trade": 10.06,
+    "income": 13847,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Iraq",
+    "iso3": "IRQ",
+    "continent": "Asia",
+    "trade": 49.22,
+    "geo_trade": 19.14,
+    "income": 15855,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Ireland",
+    "iso3": "IRL",
+    "continent": "Europe",
+    "trade": 118.84,
+    "geo_trade": 33.85,
+    "income": 19197,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Israel",
+    "iso3": "ISR",
+    "continent": "Asia",
+    "trade": 85.8,
+    "geo_trade": 54.17,
+    "income": 21953,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Italy",
+    "iso3": "ITA",
+    "continent": "Europe",
+    "trade": 46.06,
+    "geo_trade": 13.97,
+    "income": 27189,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Ivory Coast",
+    "iso3": "CIV",
+    "continent": "Africa",
+    "trade": 78.19,
+    "geo_trade": 16.58,
+    "income": 3740,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Jamaica",
+    "iso3": "JAM",
+    "continent": "North and Central America",
+    "trade": 131.89,
+    "geo_trade": 22.19,
+    "income": 4726,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Japan",
+    "iso3": "JPN",
+    "continent": "Asia",
+    "trade": 25.54,
+    "geo_trade": 5.47,
+    "income": 18820,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Jordan",
+    "iso3": "JOR",
+    "continent": "Asia",
+    "trade": 113.5,
+    "geo_trade": 68.18,
+    "income": 15655,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Kenya",
+    "iso3": "KEN",
+    "continent": "Africa",
+    "trade": 51.69,
+    "geo_trade": 12.48,
+    "income": 2014,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Korea, Republic of",
+    "iso3": "KOR",
+    "continent": "Asia",
+    "trade": 67.86,
+    "geo_trade": 14.36,
+    "income": 10361,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Kuwait",
+    "iso3": "KWT",
+    "continent": "Asia",
+    "trade": 96.45,
+    "geo_trade": 42.55,
+    "income": 35065,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Laos",
+    "iso3": "LAO",
+    "continent": "Asia",
+    "trade": 13.8,
+    "geo_trade": 27.32,
+    "income": 2739,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Lesotho",
+    "iso3": "LSO",
+    "continent": "Africa",
+    "trade": 152.42,
+    "geo_trade": 20.66,
+    "income": 2028,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Liberia",
+    "iso3": "LBR",
+    "continent": "Africa",
+    "trade": 79.63,
+    "geo_trade": 29.81,
+    "income": 2312,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Luxembourg",
+    "iso3": "LUX",
+    "continent": "Europe",
+    "trade": 211.94,
+    "geo_trade": 281.29,
+    "income": 30782,
+    "in98": false,
+    "outlier": true
+  },
+  {
+    "country": "Madagascar",
+    "iso3": "MDG",
+    "continent": "Africa",
+    "trade": 30.99,
+    "geo_trade": 9.9,
+    "income": 1707,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Malawi",
+    "iso3": "MWI",
+    "continent": "Africa",
+    "trade": 54.09,
+    "geo_trade": 12.67,
+    "income": 1171,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Malaysia",
+    "iso3": "MYS",
+    "continent": "Asia",
+    "trade": 104.69,
+    "geo_trade": 16.82,
+    "income": 10458,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Mali",
+    "iso3": "MLI",
+    "continent": "Africa",
+    "trade": 73.6,
+    "geo_trade": 12.8,
+    "income": 1686,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Malta",
+    "iso3": "MLT",
+    "continent": "Europe",
+    "trade": 160.86,
+    "geo_trade": 98.14,
+    "income": 15380,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Mauritania",
+    "iso3": "MRT",
+    "continent": "Africa",
+    "trade": 141.56,
+    "geo_trade": 23.44,
+    "income": 2674,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Mauritius",
+    "iso3": "MUS",
+    "continent": "Africa",
+    "trade": 109.1,
+    "geo_trade": 31.11,
+    "income": 7474,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Mexico",
+    "iso3": "MEX",
+    "continent": "North and Central America",
+    "trade": 25.74,
+    "geo_trade": 4.52,
+    "income": 17036,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Mongolia",
+    "iso3": "MNG",
+    "continent": "Asia",
+    "trade": 82.72,
+    "geo_trade": 13.52,
+    "income": 3966,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Morocco",
+    "iso3": "MAR",
+    "continent": "Africa",
+    "trade": 58.5,
+    "geo_trade": 12.71,
+    "income": 6427,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Mozambique",
+    "iso3": "MOZ",
+    "continent": "Africa",
+    "trade": 18.38,
+    "geo_trade": 11.11,
+    "income": 1417,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Myanmar",
+    "iso3": "MMR",
+    "continent": "Asia",
+    "trade": 13.16,
+    "geo_trade": 10.74,
+    "income": 1332,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Namibia",
+    "iso3": "NAM",
+    "continent": "Africa",
+    "trade": 119.81,
+    "geo_trade": 21.31,
+    "income": 8465,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Nepal",
+    "iso3": "NPL",
+    "continent": "Asia",
+    "trade": 31.29,
+    "geo_trade": 13.26,
+    "income": 2244,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Netherlands",
+    "iso3": "NLD",
+    "continent": "Europe",
+    "trade": 118.76,
+    "geo_trade": 35.84,
+    "income": 28563,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "New Zealand",
+    "iso3": "NZL",
+    "continent": "Oceania",
+    "trade": 65.25,
+    "geo_trade": 8.19,
+    "income": 26039,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Nicaragua",
+    "iso3": "NIC",
+    "continent": "North and Central America",
+    "trade": 36.6,
+    "geo_trade": 23.46,
+    "income": 5900,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Niger",
+    "iso3": "NER",
+    "continent": "Africa",
+    "trade": 51.27,
+    "geo_trade": 12.37,
+    "income": 1098,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Nigeria",
+    "iso3": "NGA",
+    "continent": "Africa",
+    "trade": 28.53,
+    "geo_trade": 8.68,
+    "income": 2874,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Norway",
+    "iso3": "NOR",
+    "continent": "Europe",
+    "trade": 86,
+    "geo_trade": 23.54,
+    "income": 28749,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Oman",
+    "iso3": "OMN",
+    "continent": "Asia",
+    "trade": 87.06,
+    "geo_trade": 34.19,
+    "income": 31609,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Pakistan",
+    "iso3": "PAK",
+    "continent": "Asia",
+    "trade": 34,
+    "geo_trade": 8.04,
+    "income": 4249,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Panama",
+    "iso3": "PAN",
+    "continent": "North and Central America",
+    "trade": 70.96,
+    "geo_trade": 23.56,
+    "income": 10039,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Papua New Guinea",
+    "iso3": "PNG",
+    "continent": "Oceania",
+    "trade": 94.52,
+    "geo_trade": 10.17,
+    "income": 3374,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Paraguay",
+    "iso3": "PRY",
+    "continent": "South America",
+    "trade": 49.58,
+    "geo_trade": 10.43,
+    "income": 6241,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Peru",
+    "iso3": "PER",
+    "continent": "South America",
+    "trade": 39.42,
+    "geo_trade": 7.03,
+    "income": 8141,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Philippines",
+    "iso3": "PHL",
+    "continent": "Asia",
+    "trade": 45.84,
+    "geo_trade": 8.84,
+    "income": 4229,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Poland",
+    "iso3": "POL",
+    "continent": "Europe",
+    "trade": 35.07,
+    "geo_trade": 13.84,
+    "income": 8079,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Portugal",
+    "iso3": "PRT",
+    "continent": "Europe",
+    "trade": 77.95,
+    "geo_trade": 18.78,
+    "income": 11343,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Puerto Rico",
+    "iso3": "PRI",
+    "continent": "North and Central America",
+    "trade": 136.74,
+    "geo_trade": 22.75,
+    "income": 21842,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Qatar",
+    "iso3": "QAT",
+    "continent": "Asia",
+    "trade": 80.94,
+    "geo_trade": 69.56,
+    "income": 36646,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Reunion",
+    "iso3": "REU",
+    "continent": "Africa",
+    "trade": 53.14,
+    "geo_trade": 39.92,
+    "income": 7858,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Romania",
+    "iso3": "ROM",
+    "continent": "Europe",
+    "trade": 41.62,
+    "geo_trade": 18.8,
+    "income": 4021,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Rwanda",
+    "iso3": "RWA",
+    "continent": "Africa",
+    "trade": 30.65,
+    "geo_trade": 26.2,
+    "income": 1539,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Saudi Arabia",
+    "iso3": "SAU",
+    "continent": "Asia",
+    "trade": 79.97,
+    "geo_trade": 14.98,
+    "income": 28180,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Senegal",
+    "iso3": "SEN",
+    "continent": "Africa",
+    "trade": 70.63,
+    "geo_trade": 19.87,
+    "income": 2688,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Seychelles",
+    "iso3": "SYC",
+    "continent": "Africa",
+    "trade": 111.95,
+    "geo_trade": 84.98,
+    "income": 7058,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Sierra Leone",
+    "iso3": "SLE",
+    "continent": "Africa",
+    "trade": 19.15,
+    "geo_trade": 27.81,
+    "income": 2411,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Singapore",
+    "iso3": "SGP",
+    "continent": "Asia",
+    "trade": 318.07,
+    "geo_trade": 48.9,
+    "income": 17986,
+    "in98": true,
+    "outlier": true
+  },
+  {
+    "country": "Solomon Islands",
+    "iso3": "SLB",
+    "continent": "Oceania",
+    "trade": 123.6,
+    "geo_trade": 25.12,
+    "income": 5109,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Somalia",
+    "iso3": "SOM",
+    "continent": "Africa",
+    "trade": 25.64,
+    "geo_trade": 14.89,
+    "income": 1574,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "South Africa",
+    "iso3": "ZAF",
+    "continent": "Africa",
+    "trade": 55.43,
+    "geo_trade": 8.9,
+    "income": 9930,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Soviet Union",
+    "iso3": "RUS",
+    "continent": "Europe",
+    "trade": 18.28,
+    "geo_trade": 3.68,
+    "income": 13700,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Spain",
+    "iso3": "ESP",
+    "continent": "Europe",
+    "trade": 43.51,
+    "geo_trade": 12.38,
+    "income": 21169,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Sri Lanka",
+    "iso3": "LKA",
+    "continent": "Asia",
+    "trade": 62.93,
+    "geo_trade": 13.94,
+    "income": 5597,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "St. Lucia",
+    "iso3": "LCA",
+    "continent": "North and Central America",
+    "trade": 165.77,
+    "geo_trade": 68.83,
+    "income": 5317,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "St. Vincent & Grenadines",
+    "iso3": "VCT",
+    "continent": "North and Central America",
+    "trade": 152.17,
+    "geo_trade": 79.41,
+    "income": 5796,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Sudan",
+    "iso3": "SDN",
+    "continent": "Africa",
+    "trade": 21.34,
+    "geo_trade": 10.97,
+    "income": 2436,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Suriname",
+    "iso3": "SUR",
+    "continent": "South America",
+    "trade": 82.99,
+    "geo_trade": 30.96,
+    "income": 10883,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Swaziland",
+    "iso3": "SWZ",
+    "continent": "Africa",
+    "trade": 118.71,
+    "geo_trade": 56.87,
+    "income": 5225,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Sweden",
+    "iso3": "SWE",
+    "continent": "Europe",
+    "trade": 69.02,
+    "geo_trade": 18.22,
+    "income": 26504,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Switzerland",
+    "iso3": "CHE",
+    "continent": "Europe",
+    "trade": 77.69,
+    "geo_trade": 32.57,
+    "income": 29848,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Syria",
+    "iso3": "SYR",
+    "continent": "Asia",
+    "trade": 37.23,
+    "geo_trade": 37.44,
+    "income": 17166,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Taiwan",
+    "iso3": "TWN",
+    "continent": "Asia",
+    "trade": 94.62,
+    "geo_trade": 17.92,
+    "income": 12701,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Tanzania",
+    "iso3": "TZA",
+    "continent": "Africa",
+    "trade": 21.03,
+    "geo_trade": 10.97,
+    "income": 975,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Thailand",
+    "iso3": "THA",
+    "continent": "Asia",
+    "trade": 51.2,
+    "geo_trade": 9.45,
+    "income": 4751,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Togo",
+    "iso3": "TGO",
+    "continent": "Africa",
+    "trade": 105.52,
+    "geo_trade": 41.47,
+    "income": 1516,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Tonga",
+    "iso3": "TON",
+    "continent": "Oceania",
+    "trade": 102.25,
+    "geo_trade": 43.4,
+    "income": 6022,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Trinidad & Tobago",
+    "iso3": "TTO",
+    "continent": "North and Central America",
+    "trade": 61.9,
+    "geo_trade": 30.33,
+    "income": 25529,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Tunisia",
+    "iso3": "TUN",
+    "continent": "Africa",
+    "trade": 71.33,
+    "geo_trade": 23.83,
+    "income": 8783,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Turkey",
+    "iso3": "TUR",
+    "continent": "Europe",
+    "trade": 44.4,
+    "geo_trade": 11.26,
+    "income": 7091,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Uganda",
+    "iso3": "UGA",
+    "continent": "Africa",
+    "trade": 22.54,
+    "geo_trade": 12.97,
+    "income": 1224,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "United Arab Emirates",
+    "iso3": "ARE",
+    "continent": "Asia",
+    "trade": 89.66,
+    "geo_trade": 33.42,
+    "income": 38190,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "United Kingdom",
+    "iso3": "GBR",
+    "continent": "Europe",
+    "trade": 56.87,
+    "geo_trade": 13.47,
+    "income": 22981,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "United States",
+    "iso3": "USA",
+    "continent": "North and Central America",
+    "trade": 18.01,
+    "geo_trade": 2.56,
+    "income": 33783,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Uruguay",
+    "iso3": "URY",
+    "continent": "South America",
+    "trade": 47.86,
+    "geo_trade": 17.07,
+    "income": 10216,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Vanuatu",
+    "iso3": "VUT",
+    "continent": "Oceania",
+    "trade": 123.33,
+    "geo_trade": 30.86,
+    "income": 5707,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Venezuela",
+    "iso3": "VEN",
+    "continent": "South America",
+    "trade": 40.76,
+    "geo_trade": 8.94,
+    "income": 18362,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Western Samoa",
+    "iso3": "WSM",
+    "continent": "Oceania",
+    "trade": 92.17,
+    "geo_trade": 32.77,
+    "income": 5388,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Yemen",
+    "iso3": "YEM",
+    "continent": "Asia",
+    "trade": 49.34,
+    "geo_trade": 16.83,
+    "income": 6425,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Yugoslavia",
+    "iso3": "YUG",
+    "continent": "Europe",
+    "trade": 57.88,
+    "geo_trade": 25.82,
+    "income": 11417,
+    "in98": false,
+    "outlier": false
+  },
+  {
+    "country": "Zaire",
+    "iso3": "ZAR",
+    "continent": "Africa",
+    "trade": 53.15,
+    "geo_trade": 8.97,
+    "income": 1136,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Zambia",
+    "iso3": "ZMB",
+    "continent": "Africa",
+    "trade": 76.96,
+    "geo_trade": 13.81,
+    "income": 2399,
+    "in98": true,
+    "outlier": false
+  },
+  {
+    "country": "Zimbabwe",
+    "iso3": "ZWE",
+    "continent": "Africa",
+    "trade": 56.4,
+    "geo_trade": 11.27,
+    "income": 3261,
+    "in98": true,
+    "outlier": false
+  }
+]

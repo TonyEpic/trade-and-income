@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Does Trade Make Countries Richer?</title>
+  <meta name="description" content="An interactive look at Frankel and Romer (1999): do countries get richer because they trade more?">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <!--
+    Layout of the page. You normally do not need to edit this file.
+    Each box below is filled from one file, owned by one person:
+      header, summary and section texts  -> content/text/*.md   (text branch)
+      chart                              -> chart/chart.js      (chart branch)
+      table                              -> table/table.js      (table branch)
+      exam questions                     -> content/questions.md (questions branch)
+    See README.md.
+  -->
+
+  <header class="site-header">
+    <div class="wrap" data-md="content/text/00_header.md"></div>
+  </header>
+
+  <main class="wrap">
+    <section class="summary-box" aria-label="Summary" data-md="content/text/01_summary.md"></section>
+
+    <section id="question" data-md="content/text/02_question.md"></section>
+
+    <section id="method" data-md="content/text/03_method.md"></section>
+
+    <section id="findings">
+      <div data-md="content/text/04_findings.md"></div>
+      <div id="chart" class="figure"></div>
+    </section>
+
+    <section id="robustness">
+      <div data-md="content/text/05_robustness.md"></div>
+      <div id="table" class="figure"></div>
+    </section>
+
+    <section id="exam">
+      <div data-md="content/text/06_exam_intro.md"></div>
+      <div id="questions"></div>
+    </section>
+
+    <section id="takeaway" data-md="content/text/07_takeaway.md"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap" data-md="content/text/08_footer.md"></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+  <script src="chart/chart.js"></script>
+  <script src="table/table.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
