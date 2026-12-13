@@ -1,3 +1,3 @@
-## In short
+## The paper in one minute
 
-[[Summary box, 4 to 6 sentences, no jargon. What is the question? How did the paper answer it (geography as a natural experiment)? What did they find (about 2% more income per extra percentage point of trade)? What did we find when we checked it (the effect mostly disappears once we account for distance from the equator)?]]
+Countries that trade a lot tend to be richer, but that alone does not tell us whether trade *makes* them richer or whether rich countries simply trade more. Frankel and Romer (1999) solve this with geography: no country can choose how close it is to big markets, so they only use the part of trade that geography explains. For 150 countries in 1985 they find that a trade share 10 percentage points higher raises income per person by about 22%. We reproduced their numbers almost exactly. But geography also brings climate, health and institutions: once we account for distance from the equator, the effect drops to about 4% and is no longer clearly different from zero. **Our takeaway:** trade and income clearly go together, but how much of this is caused by trade is much less certain than the paper suggests.
