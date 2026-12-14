@@ -14,13 +14,15 @@ Frankel and Romer regress each country's actual trade share on the trade share p
 
 A country whose geography predicts a trade share that is 1 percentage point higher actually trades about 0.45 percentage points more, so geography does move trade. This checks the first IV condition, relevance. With an F-statistic of 13.13 the instrument passes the rule of thumb from class (F above 10), but only just, so it is not very strong. The regression says nothing about the second condition, exogeneity: whether geography affects income only through trade cannot be tested with a single instrument.
 
+Note that 13.13 uses the paper's standard errors. With robust standard errors, as in our table above, the F-statistic drops to 5.0, so geography is in fact a weak instrument for trade.
+
 ## Question 2: Why is the IV estimate larger than OLS?
 
 Reverse causality should make the OLS estimate too large, yet the IV estimate (1.97) is more than twice the OLS estimate (0.85). One explanation is measurement error in the trade share. Is this convincing, given that in our extension the IV estimate falls to 0.35, below the OLS estimate of 0.56, once distance from the equator is controlled for?
 
 ### Answer
 
-Random measurement error in the trade share biases OLS towards zero, and IV corrects this if geography is unrelated to the error. But to shrink 1.97 to 0.85, more than half of the variation in the trade share would have to be noise (0.85 / 1.97 ≈ 0.43), which Frankel and Romer themselves find implausible. Our extension points to another explanation: once distance from the equator is held fixed, IV is no longer larger than OLS. This suggests that the original IV estimate was too large because geography also affects income directly, rather than OLS being too small.
+Random measurement error in the trade share biases OLS towards zero, and IV corrects this if geography is unrelated to the error. But to shrink 1.97 to 0.85, more than half of the variation in the trade share would have to be noise (0.85 / 1.97 ≈ 0.43), which seems implausible. Our extension points to another explanation: once distance from the equator is held fixed, IV is no longer larger than OLS. This suggests that the original IV estimate was too large because geography also affects income directly, rather than OLS being too small.
 
 ## Question 3: What if geography matters for other reasons?
 
