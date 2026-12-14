@@ -1,3 +1,3 @@
 ## Test yourself
 
-[[One sentence: three exam-style questions about the paper, from easy to hard. Click "Show answer" to check yourself.]]
+Three exam-style questions about the paper, from warm-up to tricky: try to answer each one, then click "Show answer" to check yourself.

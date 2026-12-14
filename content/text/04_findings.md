@@ -1,3 +1,3 @@
 ## Countries that trade more are richer
 
-[[Two or three sentences that lead into the chart: what the reader should look at, and what to try (switch to "trade predicted by geography", remove Luxembourg and Singapore). The chart is right below this text.]]
+Each dot below is one country in 1985: further right means more trade compared to the size of the economy, higher up means more income per worker. Start with actual trade, then switch to **trade predicted by geography** and see whether the upward pattern survives. Then try the samples: the 98-country set leaves out oil producers and countries with less reliable data, and you can remove **Luxembourg and Singapore**, two tiny economies that trade more than their whole GDP. With geography, the paper finds that 10 more points of trade go with about 22% more income, more than twice the 9% from a simple comparison of countries.

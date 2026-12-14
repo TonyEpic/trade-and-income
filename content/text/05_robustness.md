@@ -1,3 +1,3 @@
-## Does the result hold up?
+## Is it really trade, or is it geography?
 
-[[Two or three sentences that lead into the table: geography may affect income in other ways too, for example through climate, disease or institutions. When we take these into account, the effect gets much smaller. The table is right below this text.]]
+The trick only works if geography affects income through trade alone, and we doubt that. Many countries in Western Europe are both close to big trading partners *and* far from the equator, with a mild climate, few tropical diseases and strong institutions, things that can make a country rich on their own. In the table, add these factors one by one and watch the effect of trade: with distance from the equator it falls from about 22% to about 4% for 10 more points of trade, and with the quality of institutions to about 5%, and in both cases we can no longer be confident it is above zero. Removing Luxembourg and Singapore, on the other hand, does not hurt the result.
